@@ -1,7 +1,5 @@
 ## Create Task Work
 
-{% include navigation.html %}
-
 Create Task One-Minute Video Link: https://drive.google.com/file/d/1Jdd3l3uBkOyCpBLy6Sq-IKOuFc-7U9Kr/view?usp=sharing
 
 ## 3A:
